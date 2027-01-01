@@ -1,4 +1,4 @@
-# News & Rewards
+# News & Rewards App
 
 Kotlin + Material 3 Android app with Firebase Cloud Messaging and Google AdMob test ads.
 

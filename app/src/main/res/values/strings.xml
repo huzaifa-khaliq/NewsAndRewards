@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">News &amp; Rewards</string>
+    <string name="notif_channel_id">news_channel</string>
+    <string name="notif_channel_name">News Alerts</string>
+
+    <string name="test_banner_id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="test_interstitial_id">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="test_rewarded_id">ca-app-pub-3940256099942544/5224354917</string>
+</resources>

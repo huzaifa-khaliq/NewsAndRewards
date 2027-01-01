@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg_canvas">#F6F7F8</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="line_subtle">#E2E6EA</color>
+    <color name="text_main">#0F172A</color>
+    <color name="text_muted">#475569</color>
+    <color name="green_primary">#15803D</color>
+    <color name="wallet_bg">#15803D</color>
+    <color name="wallet_text">#FFFFFF</color>
+    <color name="wallet_sub">#DCFCE7</color>
+</resources>

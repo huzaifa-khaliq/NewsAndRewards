@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "535273400801",
+    "project_id": "comdothuzaifa-newsrewards",
+    "storage_bucket": "comdothuzaifa-newsrewards.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535273400801:android:30d1ddd17b6a15e0a6caa0",
+        "android_client_info": {
+          "package_name": "com.huzaifa.newsrewards"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmi71sU5EvzfIp9OVPy7Vug1yshMMRAhI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
